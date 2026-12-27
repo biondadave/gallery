@@ -83,8 +83,8 @@ adb shell content call --uri content://media/external --method scan_file \
 ## Building
 
 ```bash
-export JAVA_HOME=/home/davide/.jdks/temurin-17
-export PATH="$JAVA_HOME/bin:/home/davide/Android/Sdk/platform-tools:$PATH"
+export JAVA_HOME=/path/to/jdk-17
+export PATH="$JAVA_HOME/bin:$HOME/Android/Sdk/platform-tools:$PATH"
 ./gradlew assembleDebug
 adb install -r app/build/outputs/apk/debug/app-debug.apk
 ```
